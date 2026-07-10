@@ -1,0 +1,47 @@
+<footer>
+
+
+<div class="footer-logo">
+
+The Cake & Sweets Hayes Limited
+
+</div>
+
+
+<p>
+
+Luxury Cakes • Desserts • Sweets
+
+</p>
+
+
+<div class="footer-links">
+
+
+<a href="privacy.html">
+Privacy Policy
+</a>
+
+
+<a href="terms.html">
+Terms & Conditions
+</a>
+
+
+<a href="contact.html">
+Contact
+</a>
+
+
+</div>
+
+
+
+<p>
+
+© 2026 The Cake and Sweets Hayes Limited
+
+</p>
+
+
+</footer>

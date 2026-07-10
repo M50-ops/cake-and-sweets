@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Your Cart | The Cake and Sweets Hayes Limited</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+
+<header class="header">
+
+
+<div class="logo">
+
+The Cake & Sweets
+
+<span>Hayes Limited</span>
+
+</div>
+
+
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="shop.html">Shop</a></li>
+
+<li><a href="booking.html">Book Cake</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+
+
+<div class="cart-icon">
+
+🛒
+
+<span id="cart-count">0</span>
+
+</div>
+
+
+
+</header>
+
+
+
+
+
+
+<!-- CART PAGE -->
+
+
+<section class="cart-section">
+
+
+<h1>
+
+Your Shopping Cart
+
+</h1>
+
+
+
+<div id="cart-container">
+
+
+</div>
+
+
+
+
+
+<div class="cart-summary">
+
+
+<h2>
+
+Order Summary
+
+</h2>
+
+
+
+<p>
+
+Total:
+
+<strong>
+
+£<span id="cart-total">0</span>
+
+</strong>
+
+</p>
+
+
+
+
+<a href="shop.html" class="btn">
+
+Continue Shopping
+
+</a>
+
+
+
+
+<a href="checkout.html" class="btn">
+
+Checkout
+
+</a>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<footer>
+
+
+<div class="footer-logo">
+
+The Cake & Sweets Hayes Limited
+
+</div>
+
+
+<p>
+
+Luxury Cakes • Desserts • Sweets
+
+</p>
+
+
+<p>
+
+© 2026 All Rights Reserved
+
+</p>
+
+
+</footer>
+
+
+
+
+
+
+<script src="js/app.js"></script>
+
+
+<script>
+
+
+// LOAD CART ITEMS
+
+
+let cartItems =
+JSON.parse(localStorage.getItem("cakeCart")) || [];
+
+
+
+const container =
+document.getElementById("cart-container");
+
+
+
+const totalBox =
+document.getElementById("cart-total");
+
+
+
+
+
+function displayCart(){
+
+
+container.innerHTML="";
+
+
+let total = 0;
+
+
+
+if(cartItems.length === 0){
+
+
+container.innerHTML = `
+
+<div class="empty-cart">
+
+<h2>Your cart is empty</h2>
+
+<p>Add some delicious cakes first.</p>
+
+<a href="shop.html" class="btn">
+Browse Cakes
+</a>
+
+</div>
+
+`;
+
+
+totalBox.innerHTML="0";
+
+return;
+
+
+}
+
+
+
+
+
+
+
+cartItems.forEach((item,index)=>{
+
+
+
+total += item.price;
+
+
+
+let product = document.createElement("div");
+
+
+
+product.className="cart-item";
+
+
+
+product.innerHTML = `
+
+
+<h3>${item.name}</h3>
+
+
+<p>
+
+Price:
+£${item.price}
+
+</p>
+
+
+
+<button class="btn"
+
+onclick="removeItem(${index})">
+
+Remove
+
+</button>
+
+
+
+`;
+
+
+
+container.appendChild(product);
+
+
+
+});
+
+
+
+totalBox.innerHTML = total;
+
+
+
+}
+
+
+
+
+
+function removeItem(index){
+
+
+cartItems.splice(index,1);
+
+
+
+localStorage.setItem(
+
+"cakeCart",
+
+JSON.stringify(cartItems)
+
+);
+
+
+
+displayCart();
+
+
+
+updateCartCount();
+
+
+
+}
+
+
+
+
+
+displayCart();
+
+
+
+</script>
+
+
+
+</body>
+
+</html>

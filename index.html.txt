@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Cake and Sweets Hayes Limited | Luxury Cakes & Sweets</title>
+
+    <meta name="description" content="The Cake and Sweets Hayes Limited - Luxury handmade cakes, desserts and sweets for every celebration.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="logo">
+        The Cake & Sweets
+        <span>Hayes Limited</span>
+    </div>
+
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="booking.html">Book Cake</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <div class="cart-icon">
+        🛒
+        <span id="cart-count">0</span>
+    </div>
+
+
+</header>
+
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+
+    <div class="hero-content">
+
+        <h1>
+            Luxury Cakes Made
+            <span>With Love</span>
+        </h1>
+
+
+        <p>
+            Handmade celebration cakes, premium desserts and traditional sweets
+            crafted specially for your unforgettable moments.
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a href="shop.html" class="btn">
+                Order Now
+            </a>
+
+
+            <a href="booking.html" class="btn-outline">
+                Book A Cake
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- FEATURED PRODUCTS -->
+
+
+<section class="featured">
+
+
+<h2>Our Specialities</h2>
+
+
+<p class="section-text">
+Discover our beautiful range of cakes and sweets created for birthdays,
+weddings and special occasions.
+</p>
+
+
+
+<div class="cake-grid">
+
+
+<div class="cake-card">
+
+<img src="images/cake1.jpg" alt="Luxury Birthday Cake">
+
+<h3>Birthday Cakes</h3>
+
+<p>
+Beautiful customised cakes designed for every celebration.
+</p>
+
+<a href="shop.html">
+View Cakes
+</a>
+
+</div>
+
+
+
+
+
+<div class="cake-card">
+
+<img src="images/cake2.jpg" alt="Wedding Cake">
+
+<h3>Wedding Cakes</h3>
+
+<p>
+Elegant wedding cakes made for your perfect day.
+</p>
+
+<a href="shop.html">
+View Cakes
+</a>
+
+</div>
+
+
+
+
+
+<div class="cake-card">
+
+<img src="images/cake3.jpg" alt="Luxury Desserts">
+
+<h3>Desserts & Sweets</h3>
+
+<p>
+Delicious treats prepared with premium ingredients.
+</p>
+
+<a href="shop.html">
+View Products
+</a>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- ABOUT -->
+
+
+<section class="about-preview">
+
+
+<div>
+
+<h2>
+About Us
+</h2>
+
+
+<p>
+
+At The Cake and Sweets Hayes Limited, we create luxury cakes and
+sweet treats that make every celebration special.
+
+From personalised birthday cakes to elegant wedding designs,
+every creation is made with care and attention to detail.
+
+</p>
+
+
+<a href="about.html" class="btn">
+Learn More
+</a>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- WHY CHOOSE US -->
+
+
+<section class="features">
+
+
+<h2>
+Why Choose Us?
+</h2>
+
+
+
+<div class="feature-grid">
+
+
+<div>
+<h3>🎂 Handmade Quality</h3>
+<p>
+Fresh cakes made with premium ingredients.
+</p>
+</div>
+
+
+
+<div>
+<h3>✨ Custom Designs</h3>
+<p>
+Your ideas transformed into beautiful cakes.
+</p>
+</div>
+
+
+
+<div>
+<h3>🚚 Collection & Delivery</h3>
+<p>
+Easy ordering options for your convenience.
+</p>
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- REVIEWS -->
+
+
+<section class="reviews">
+
+
+<h2>
+Customer Reviews
+</h2>
+
+
+
+<div class="review-box">
+
+
+<p>
+"Beautiful cake and amazing service. Everyone loved it!"
+</p>
+
+
+<h4>
+★★★★★
+</h4>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- CALL TO ACTION -->
+
+
+<section class="cta">
+
+
+<h2>
+Ready To Order Your Dream Cake?
+</h2>
+
+
+<p>
+Book your custom cake today.
+</p>
+
+
+<a href="booking.html" class="btn">
+Start Booking
+</a>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+
+<footer>
+
+
+<div class="footer-logo">
+
+The Cake & Sweets Hayes Limited
+
+</div>
+
+
+
+<p>
+Luxury Cakes • Desserts • Sweets
+</p>
+
+
+<p>
+© 2026 The Cake and Sweets Hayes Limited
+</p>
+
+
+</footer>
+
+
+
+
+<script src="js/app.js"></script>
+
+
+</body>
+</html>

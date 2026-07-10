@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Book A Cake | The Cake and Sweets Hayes Limited</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+
+
+<!-- HEADER -->
+
+<header class="header">
+
+
+<div class="logo">
+
+The Cake & Sweets
+
+<span>Hayes Limited</span>
+
+</div>
+
+
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="shop.html">Shop</a></li>
+
+<li><a href="booking.html">Book Cake</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+
+
+<div class="cart-icon">
+
+🛒
+
+<span id="cart-count">0</span>
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+<!-- BOOKING HERO -->
+
+
+<section class="shop-hero">
+
+
+<h1>
+
+Create Your Dream Cake
+
+</h1>
+
+
+<p>
+
+Tell us your idea and we will create something special.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- BOOKING FORM -->
+
+
+<section class="booking-section">
+
+
+<h2>
+
+Cake Booking Form
+
+</h2>
+
+
+
+<div class="booking-container">
+
+
+
+<form id="booking-form">
+
+
+
+
+
+<label>
+
+Full Name
+
+</label>
+
+
+<input 
+type="text"
+placeholder="Your name"
+required>
+
+
+
+
+
+
+
+<label>
+
+Phone Number
+
+</label>
+
+
+<input 
+type="tel"
+placeholder="07XXXXXXXXX"
+required>
+
+
+
+
+
+
+
+<label>
+
+Email
+
+</label>
+
+
+<input 
+type="email"
+placeholder="your@email.com"
+required>
+
+
+
+
+
+
+
+<label>
+
+Occasion
+
+</label>
+
+
+<select>
+
+
+<option>
+Birthday
+</option>
+
+
+<option>
+Wedding
+</option>
+
+
+<option>
+Anniversary
+</option>
+
+
+<option>
+Baby Shower
+</option>
+
+
+<option>
+Other Celebration
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+<label>
+
+Cake Required Date
+
+</label>
+
+
+<input 
+type="date"
+required>
+
+
+
+
+
+
+
+<label>
+
+Preferred Collection Time
+
+</label>
+
+
+<select>
+
+
+<option>
+Morning
+</option>
+
+
+<option>
+Afternoon
+</option>
+
+
+<option>
+Evening
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+
+<label>
+
+Cake Flavour
+
+</label>
+
+
+<select>
+
+
+<option>
+Chocolate
+</option>
+
+
+<option>
+Vanilla
+</option>
+
+
+<option>
+Red Velvet
+</option>
+
+
+<option>
+Fruit Cake
+</option>
+
+
+<option>
+Custom Flavour
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+<label>
+
+Cake Size
+
+</label>
+
+
+<select>
+
+
+<option>
+Small
+</option>
+
+
+<option>
+Medium
+</option>
+
+
+<option>
+Large
+</option>
+
+
+<option>
+Wedding Size
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+
+<label>
+
+Delivery Option
+
+</label>
+
+
+<select>
+
+
+<option>
+Collection From Shop
+</option>
+
+
+<option>
+Local Delivery
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+<label>
+
+Cake Design Description
+
+</label>
+
+
+<textarea
+
+rows="6"
+
+placeholder="Describe your dream cake design...">
+
+</textarea>
+
+
+
+
+
+
+
+
+<label>
+
+Upload Inspiration Image
+
+</label>
+
+
+<input 
+type="file"
+accept="image/*">
+
+
+
+
+
+
+
+<button 
+class="btn"
+type="submit">
+
+Send Booking Request
+
+</button>
+
+
+
+
+
+</form>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- INFO -->
+
+
+<section class="cta">
+
+
+<h2>
+
+Need Help Designing Your Cake?
+
+</h2>
+
+
+<p>
+
+Our team can help you create the perfect celebration cake.
+
+</p>
+
+
+<a href="contact.html" class="btn">
+
+Contact Us
+
+</a>
+
+
+</section>
+
+
+
+
+
+
+
+<footer>
+
+
+<div class="footer-logo">
+
+The Cake & Sweets Hayes Limited
+
+</div>
+
+
+<p>
+
+Luxury Cakes • Desserts • Sweets
+
+</p>
+
+
+<p>
+
+© 2026 All Rights Reserved
+
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+<script src="js/app.js"></script>
+
+
+<script>
+
+
+document
+.getElementById("booking-form")
+.addEventListener(
+"submit",
+function(e){
+
+
+e.preventDefault();
+
+
+
+alert(
+
+"Thank you! Your cake booking request has been received. We will contact you soon."
+
+);
+
+
+
+this.reset();
+
+
+});
+
+
+</script>
+
+
+
+</body>
+
+</html>

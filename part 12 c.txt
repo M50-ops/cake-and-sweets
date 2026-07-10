@@ -1,0 +1,34 @@
+css/style.css
+
+.whatsapp-button {
+
+position:fixed;
+
+bottom:25px;
+
+right:25px;
+
+background:#25D366;
+
+color:white;
+
+padding:15px 25px;
+
+border-radius:50px;
+
+font-weight:bold;
+
+text-decoration:none;
+
+z-index:1000;
+
+box-shadow:0 5px 20px rgba(0,0,0,.3);
+
+}
+
+
+.whatsapp-button:hover {
+
+transform:scale(1.05);
+
+}

@@ -1,0 +1,271 @@
+/* =====================================
+   THE CAKE AND SWEETS HAYES LIMITED
+   Main JavaScript File
+   ===================================== */
+
+
+/* =====================================
+   CART SYSTEM
+   ===================================== */
+
+
+let cart = JSON.parse(localStorage.getItem("cakeCart")) || [];
+
+
+function updateCartCount(){
+
+    const cartCount = document.getElementById("cart-count");
+
+
+    if(cartCount){
+
+        cartCount.textContent = cart.length;
+
+    }
+
+}
+
+
+updateCartCount();
+
+
+
+
+
+/* =====================================
+   ADD TO CART FUNCTION
+   ===================================== */
+
+
+function addToCart(product){
+
+
+    cart.push(product);
+
+
+    localStorage.setItem(
+        "cakeCart",
+        JSON.stringify(cart)
+    );
+
+
+    updateCartCount();
+
+
+    showNotification(
+        product.name + " added to cart"
+    );
+
+
+}
+
+
+
+
+
+
+/* =====================================
+   NOTIFICATION
+   ===================================== */
+
+
+function showNotification(message){
+
+
+    const notification =
+    document.createElement("div");
+
+
+    notification.className =
+    "notification";
+
+
+    notification.innerHTML = message;
+
+
+    document.body.appendChild(notification);
+
+
+
+    setTimeout(()=>{
+
+
+        notification.remove();
+
+
+    },3000);
+
+
+
+}
+
+
+
+
+
+
+/* =====================================
+   SCROLL ANIMATION
+   ===================================== */
+
+
+const sections =
+document.querySelectorAll("section");
+
+
+
+const observer =
+new IntersectionObserver(
+
+(entries)=>{
+
+
+entries.forEach(entry=>{
+
+
+if(entry.isIntersecting){
+
+
+entry.target.style.opacity="1";
+
+entry.target.style.transform=
+"translateY(0)";
+
+
+}
+
+
+
+});
+
+
+},
+
+{
+
+threshold:0.15
+
+}
+
+);
+
+
+
+
+sections.forEach(section=>{
+
+
+section.style.opacity="0";
+
+
+section.style.transform=
+"translateY(40px)";
+
+
+section.style.transition=
+"all .8s ease";
+
+
+observer.observe(section);
+
+
+
+});
+
+
+
+
+
+
+
+/* =====================================
+   MOBILE MENU SUPPORT
+   ===================================== */
+
+
+const menuButton =
+document.querySelector(".menu-button");
+
+
+const navigation =
+document.querySelector("nav ul");
+
+
+
+if(menuButton){
+
+
+menuButton.addEventListener(
+"click",
+()=>{
+
+
+navigation.classList.toggle(
+"active"
+);
+
+
+});
+
+
+}
+
+
+
+
+
+
+/* =====================================
+   SMOOTH BUTTON EFFECT
+   ===================================== */
+
+
+document.querySelectorAll("a")
+.forEach(link=>{
+
+
+link.addEventListener(
+"click",
+function(){
+
+
+this.style.opacity="0.7";
+
+
+setTimeout(()=>{
+
+
+this.style.opacity="1";
+
+
+},200);
+
+
+
+});
+
+
+});
+
+
+
+
+
+
+
+/* =====================================
+   WELCOME MESSAGE
+   ===================================== */
+
+
+window.addEventListener(
+"load",
+()=>{
+
+
+console.log(
+"Welcome to The Cake and Sweets Hayes Limited website"
+);
+
+
+});

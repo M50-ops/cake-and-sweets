@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Contact | The Cake and Sweets Hayes Limited</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+
+
+<!-- HEADER -->
+
+<header class="header">
+
+
+<div class="logo">
+
+The Cake & Sweets
+
+<span>Hayes Limited</span>
+
+</div>
+
+
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="shop.html">Shop</a></li>
+
+<li><a href="booking.html">Book Cake</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="reviews.html">Reviews</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+
+
+<div class="cart-icon">
+
+🛒
+
+<span id="cart-count">0</span>
+
+</div>
+
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<!-- CONTACT HERO -->
+
+
+<section class="shop-hero">
+
+
+<h1>
+
+Contact Us
+
+</h1>
+
+
+<p>
+
+We would love to help create your perfect cake.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- CONTACT INFORMATION -->
+
+
+<section class="contact-section">
+
+
+<h2>
+
+Get In Touch
+
+</h2>
+
+
+
+
+<div class="contact-grid">
+
+
+
+
+
+<div class="contact-card">
+
+
+<h3>
+
+📍 Address
+
+</h3>
+
+
+<p>
+
+The Cake and Sweets Hayes Limited
+
+<br>
+
+Business Address Coming Soon
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="contact-card">
+
+
+<h3>
+
+📞 Phone
+
+</h3>
+
+
+<p>
+
++44 0000 000000
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="contact-card">
+
+
+<h3>
+
+📧 Email
+
+</h3>
+
+
+<p>
+
+info@cakeandsweetshayes.com
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="contact-card">
+
+
+<h3>
+
+🕒 Opening Hours
+
+</h3>
+
+
+<p>
+
+Monday - Saturday
+
+<br>
+
+9:00 AM - 6:00 PM
+
+<br>
+
+Sunday - Closed
+
+</p>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- CONTACT FORM -->
+
+
+<section class="booking-section">
+
+
+<h2>
+
+Send Us A Message
+
+</h2>
+
+
+
+
+<div class="booking-container">
+
+
+<form id="contact-form">
+
+
+
+<label>
+
+Name
+
+</label>
+
+
+<input 
+type="text"
+placeholder="Your name"
+required>
+
+
+
+
+
+
+<label>
+
+Email
+
+</label>
+
+
+<input 
+type="email"
+placeholder="Your email"
+required>
+
+
+
+
+
+
+
+<label>
+
+Message
+
+</label>
+
+
+<textarea
+
+rows="6"
+
+placeholder="How can we help?"
+
+required>
+
+</textarea>
+
+
+
+
+
+
+
+<button class="btn">
+
+Send Message
+
+</button>
+
+
+
+</form>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- GOOGLE MAP -->
+
+
+<section class="map-section">
+
+
+<h2>
+
+Find Us
+
+</h2>
+
+
+<div class="map-box">
+
+
+<iframe
+
+src="https://www.google.com/maps?q=Hayes%20UK&output=embed"
+
+width="100%"
+
+height="400"
+
+style="border:0;"
+
+allowfullscreen=""
+
+loading="lazy">
+
+</iframe>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- SOCIAL -->
+
+
+<section class="cta">
+
+
+<h2>
+
+Follow Our Creations
+
+</h2>
+
+
+<p>
+
+See our latest cakes and designs on social media.
+
+</p>
+
+
+
+<a href="#" class="btn">
+
+Instagram
+
+</a>
+
+
+
+<a href="#" class="btn">
+
+Facebook
+
+</a>
+
+
+
+<a href="#" class="btn">
+
+WhatsApp
+
+</a>
+
+
+</section>
+
+
+
+
+
+
+
+
+<footer>
+
+
+<div class="footer-logo">
+
+The Cake & Sweets Hayes Limited
+
+</div>
+
+
+<p>
+
+Luxury Cakes • Desserts • Sweets
+
+</p>
+
+
+<p>
+
+© 2026 All Rights Reserved
+
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+
+<script src="js/app.js"></script>
+
+
+
+<script>
+
+
+document
+.getElementById("contact-form")
+.addEventListener(
+"submit",
+function(e){
+
+
+e.preventDefault();
+
+
+alert(
+"Thank you! Your message has been sent."
+);
+
+
+this.reset();
+
+
+});
+
+
+</script>
+
+
+
+
+</body>
+
+</html>
